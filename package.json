@@ -1,0 +1,15 @@
+{
+  "name": "reminder-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.19" },
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "phone": "node scripts/start.mjs --phone",
+    "dev": "node scripts/start.mjs --dev",
+    "host:build": "npm ci --include=dev --prefix backend && npm ci --include=dev --prefix frontend && npm run build --prefix backend && npm run build --prefix frontend",
+    "host": "node scripts/host.mjs",
+    "test": "node scripts/test.mjs"
+  }
+}
